@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <title>Russell Mason - Software Developer</title>
+  </head>
+  <style type="text/css">
+	@font-face {
+		font-family: reo-sans-light;
+		src: url("./assets/reo-sans-light.otf") format('opentype');
+		font-display: block;
+	}
+
+	@font-face {
+		font-family: reo-sans-bold;
+		src: url("./assets/reo-sans-bold.otf") format('opentype');
+		font-display: block;
+	}
+
+	body { margin: 0; padding: 0; font-family: reo-sans-bold; color: #ffffff; letter-spacing: 0.08em; }
+	.grid { position: absolute; top: 0; bottom: 0; left: 0; right: 0; height: 100%; display: grid; grid-template-columns: 1fr; grid-template-rows: 1fr min-content 1fr; background-image: radial-gradient(circle 950px at 13% 13%, #264549, #151a18); }
+	.github { width: 32px; height: 32px; display: none; }
+	.menu { display: none; }
+	.title { display: none; grid-column: 1; grid-row: 2; justify-self: center; }
+	.russell-mason { letter-spacing: 0.06em; }
+	.software-developer { font-family: reo-sans-light; letter-spacing: 0.26em;}
+	.copyright { display: none; font-family: reo-sans-light; letter-spacing: 0.06em; }
+
+	@media (min-height: 70px) {
+		.title { display: flex; flex-direction: column; align-items: end; }
+		.russell-mason { font-size: 41px; }
+		.software-developer { font-size: 12px; }
+	}
+
+	@media (min-width: 730px) and (min-height: 200px) {
+		.russell-mason { font-size: 82px; }
+		.software-developer { font-size: 24px; }
+	}
+
+	@media (min-height: 320px) {
+		.github { display: block; width: 39px; height: 39px; margin-bottom: 14px; }
+		.menu { display: flex; flex-direction: column; align-items: end; position: absolute; right: 36px; top: 30px; font-size: 14px; text-align: right; }
+		.menu a, .menu a:active, .menu a:visited { display: block; text-decoration: none; color: #ffffff; margin-bottom: 12px; }
+		.menu a:hover { text-decoration: underline; }
+		.grid { grid-template-columns: 1fr; grid-template-rows: 1.6fr min-content 0.4fr; }
+	}
+
+	@media (min-height: 400px) {
+		.grid { grid-template-rows: 1.3fr min-content 0.7fr; }
+		.copyright { display: block; position: absolute; right: 36px; bottom: 24px; font-size: 11px; }
+	}
+
+	@media (min-height: 520px) {
+		.grid { grid-template-rows: 1.05fr min-content 0.95fr; }
+	}
+
+  </style>
+  <body>
+	<div class="grid">
+		<div class="menu">
+			<a href="http://github.com/russell-mason" target="_blank"><img class="github" src="./assets/github.svg"></a>
+			<div class="projects">
+				<a href="http://russellmason.com/games/clocks" target="_blank">CLOCKS</a>
+				<a href="http://russellmason.com/doctor-who-ratings" target="_blank">DOCTOR WHO RATINGS</a>
+				<a href="http://russellmason.com/responsive-guide/" target="_blank">RESPONSIVE GUIDE</a>
+			</div>
+		</div>
+		<div class="title">
+			<div class="russell-mason">RUSSELL MASON</div>
+			<div class="software-developer">software developer</div>
+		</div>
+		<div class="copyright">copyright © Russell Mason 2025. All rights reserved.</div>
+	</div>
+  </body>
+</html>
